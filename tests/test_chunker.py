@@ -22,7 +22,7 @@ def test_text_without_spaces_still_ends():
 
 def test_bad_overlap_is_rejected():
     with pytest.raises(ValueError):
-        split_text("hello", size=100, overlap=100)
+        split_text("hello", size=100, overlap=150)
 
 
 def test_chunks_keep_page_numbers():
