@@ -1,0 +1,5 @@
+pymupdf
+pg8000
+python-dotenv
+pytest
+langchain-text-splitters
